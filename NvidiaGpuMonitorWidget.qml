@@ -4,6 +4,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 import "components/shared" as Shared
 
@@ -165,7 +166,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: root.widgetIcon
                 size: root.iconSize
                 color: root.statsError ? Theme.error : Theme.widgetIconColor
@@ -218,7 +219,7 @@ PluginComponent {
         Column {
             spacing: 1
 
-            DankIcon {
+            DIcon {
                 name: root.widgetIcon
                 size: root.iconSize
                 color: root.statsError ? Theme.error : Theme.widgetIconColor

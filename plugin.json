@@ -4,6 +4,7 @@
   "description": "Monitor NVIDIA GPU usage, VRAM, temperature, power consumption and process usage.",
   "category": "monitoring",
   "version": "5.1.0",
+  "requires_dms": ">=2.0.0",
   "author": "Revers.",
   "type": "widget",
   "capabilities": [
